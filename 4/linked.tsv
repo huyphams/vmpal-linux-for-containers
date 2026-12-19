@@ -1,0 +1,3 @@
+origin	version	license	aports	commit	linked into	source
+skalibs	2.16.0.0-r0	ISC	main/skalibs	b37afefa12a610b37018c8e62e5f52bd57951932	busybox	https://github.com/huyphams/vmpal-linux-for-containers/releases/download/vm-4/skalibs-2.16.0.0-r0-source.tar
+utmps	0.1.3.4-r1	ISC	main/utmps	70e2e5769c11eff1784e7dc16be166c23f0c13e2	busybox	https://github.com/huyphams/vmpal-linux-for-containers/releases/download/vm-4/utmps-0.1.3.4-r1-source.tar

@@ -1,0 +1,8 @@
+path	bytes	sha256	what
+/etc/resolv.conf	24	5c2c82cc57d0b24c3abd1f5ffc851af96a7274c8cae29cc797842ad13a13580a	not a Go program
+/sbin/vagent	198272	dc4946b9e2481a3f1ab6a70d629a17bea1d5059c947775fc96a6f87d30ea6f1b	not a Go program
+/sbin/vroot	67384	ec0ce7649c0d84c38dc30420fc2ab8b36e64c69c5a5be6442529bd252f8ae040	not a Go program
+/usr/bin/buildbridge	11862178	c359d80e1721ef20d79f1226feaf3b8c4b9bb9226d6e7edaaec1670209fa55f7	Go program (go1.26.10): vmpal.local/buildbridge (devel)
+/usr/bin/buildctl	22544546	a159b90d162e5dded73f8f294863a673e2e22a7b309bfc5ca279ad7146274da0	Go program (go1.26.8): github.com/moby/buildkit v0.35.2
+/usr/bin/buildkitd	52953250	33cc798f3d354c6688902a75483eb41cbf0eab34934b4d4bf8df4d30b9a93430	Go program (go1.26.8): github.com/moby/buildkit v0.35.2
+/var/log/apk.log	518	bf16c9758b0cb339fada65dc1f8e6a790f27fa8264b83365327d173491deb8d6	not a Go program

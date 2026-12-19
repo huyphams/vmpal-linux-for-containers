@@ -1,12 +1,38 @@
 # Linux for containers: source code
 
-[VMPal](https://vmpal.com) runs Linux containers on a Mac in a small virtual machine of its own, Linux for
-containers: an Arm64 Linux kernel from kernel.org, built with VMPal's configuration, and a root disk of Alpine Linux
-packages, BuildKit and VMPal's agent. VMPal downloads it from files.vmpal.com, and its container engine boots it with
-Apple's Virtualization framework. This repository has the source code of its GPL and other copyleft parts, for every
-version VMPal has shipped, how each version was built, and the license texts and notices of all its parts.
+[VMPal](https://vmpal.com) runs Linux containers in a small virtual machine of its own, Linux for containers: a Linux
+kernel from kernel.org, built with VMPal's configuration, and a root disk of Alpine Linux packages, BuildKit and VMPal's
+agent. VMPal downloads it from files.vmpal.com. VMPal for Mac boots it with Apple's Virtualization framework, and VMPal
+for Linux with QEMU and KVM; VMPal for Windows boots an x86_64 build of it on Hyper-V. This repository has the source
+code of its GPL and other copyleft parts, for every version VMPal has shipped, how each version was built, and the
+license texts and notices of all its parts.
 
 ## Versions
+
+### Linux for containers 4
+
+| | |
+|---|---|
+| Downloaded by | VMPal for Mac after 0.137, VMPal for Linux after 0.1.23 |
+| Archive | [files.vmpal.com/containers/4/vm.aar](https://files.vmpal.com/containers/4/vm.aar), SHA-256 `749452d4ce2f0f9fafdf15166f534c7e66867a135f7b30c8f907821850259376`; for VMPal for Linux, the same files zipped: [files.vmpal.com/containers/linux/aarch64/4/vm.zip](https://files.vmpal.com/containers/linux/aarch64/4/vm.zip), SHA-256 `02b3cea0efd707c5f1339216066dc0aaffad7bd7a18c6acd1c3934dbdc11c968` |
+| Kernel | Linux 7.3.9: [huyphams/linux, tag vmpal-v7.3.9](https://github.com/huyphams/linux/tree/vmpal-v7.3.9) |
+| BusyBox | Alpine's busybox 1.38.0-r9: [huyphams/busybox, tag vmpal-1.38.0-r9](https://github.com/huyphams/busybox/tree/vmpal-1.38.0-r9) |
+| Other packages | [4/packages.tsv](4/packages.tsv); their source in release [vm-4](https://github.com/huyphams/vmpal-linux-for-containers/releases/tag/vm-4) |
+| Linked into BusyBox | utmps 0.1.3.4-r1 and skalibs 2.16.0.0-r0 ([4/linked.tsv](4/linked.tsv)); their source in release [vm-4](https://github.com/huyphams/vmpal-linux-for-containers/releases/tag/vm-4) |
+| BuildKit | [v0.35.2](https://github.com/moby/buildkit/tree/v0.35.2); the MPL-2.0 modules it links in release [vm-4](https://github.com/huyphams/vmpal-linux-for-containers/releases/tag/vm-4) |
+| Licenses and notices | [4/NOTICES.txt](4/NOTICES.txt) |
+| Details | [4/README.md](4/README.md) |
+
+### Linux for containers 2 for PCs
+
+| | |
+|---|---|
+| Downloaded by | VMPal for Windows after 0.1.23 |
+| Archive | [files.vmpal.com/containers/pc/x86_64/2/vm.zip](https://files.vmpal.com/containers/pc/x86_64/2/vm.zip), SHA-256 `e33a15552fa4ecf4130b9e43aa97b3f5a294670580338f5fc7eb2619c1ddb6aa` |
+| What it is | Linux for containers 4 built for x86_64 and Hyper-V: [4/README.md](4/README.md#linux-for-containers-2-for-pcs) |
+| Kernel | Linux 7.3.9 with `VMPal/config-pc-x86_64`: [huyphams/linux, tag vmpal-v7.3.9](https://github.com/huyphams/linux/tree/vmpal-v7.3.9) |
+| BusyBox | Alpine's busybox 1.38.0-r13: [huyphams/busybox, tag vmpal-1.38.0-r13](https://github.com/huyphams/busybox/tree/vmpal-1.38.0-r13) |
+| Other packages and licenses | Version 4's, in release [vm-4](https://github.com/huyphams/vmpal-linux-for-containers/releases/tag/vm-4) with `busybox-1.38.0-r13-source.tar` |
 
 ### Linux for containers 2
 
@@ -57,12 +83,12 @@ version VMPal has shipped, how each version was built, and the license texts and
   libraries linked into them, Go and each Go module, as each one's source has them.
 - `SHA256SUMS`: the SHA-256 of each file in that version's release.
 
-Each release, `vm-<n>`, has one `<origin>-<pkgver>-r<pkgrel>-source.tar` per origin in `packages.tsv` and
-`linked.tsv` whose source is here, holding its aports
-folder (`aports/<main|community>/<origin>/`), every file its APKBUILD downloads (`distfiles/`) and `distfiles.tsv`.
-To build a package the way Alpine did, run Alpine's `abuild` in its aports folder on Alpine 3.24, with `SRCDEST` set
-to the `distfiles` folder. The release also has `gomod-<module>-<version>.zip` for each copyleft Go module, the exact
-zip proxy.golang.org serves.
+Each release, `vm-<n>`, has one `<origin>-<pkgver>-r<pkgrel>-source.tar` per origin in `packages.tsv` and `linked.tsv`
+whose source is here, holding its aports folder (`aports/<main|community>/<origin>/`), every file its APKBUILD downloads
+(`distfiles/`) and `distfiles.tsv`. To build a package the way Alpine did, run Alpine's `abuild` in its aports folder on
+that version's Alpine release (3.24 for versions 1 and 2, 3.25 for version 4), with `SRCDEST` set to the `distfiles`
+folder. The release also has `gomod-<module>-<version>.zip` for each copyleft Go module, the exact zip proxy.golang.org
+serves.
 
 ## Checking a source against the VM
 
@@ -97,11 +123,12 @@ licenses. [LICENSES/](LICENSES) has the full texts of the GPL-2.0, GPL-3.0, LGPL
 Some sources here go beyond what the licenses ask for:
 - Packages with a permissive choice (libcap and zstd: BSD-3-Clause or GPL), and gcc's libgcc and libstdc++, which the
   GCC Runtime Library Exception covers.
-- utmps and skalibs (ISC), which Alpine links statically into BusyBox. Their versions are the ones Alpine 3.24's
-  package index has; with them, BusyBox's `VMPal/build.sh` builds VMPal's BusyBox files byte for byte.
+- utmps and skalibs (ISC), which Alpine links statically into BusyBox. Their versions are the ones the Alpine package
+  index had when VMPal built each version; with them, BusyBox's `VMPal/build.sh` builds VMPal's BusyBox files byte for
+  byte.
 - Alpine's docker, containerd, runc, buildkit and docker-cli-buildx (version 1 only): Apache-2.0 themselves, but they
   link MPL-2.0 Go modules, which their tarballs carry in `vendor/`.
-- github.com/spdx/tools-golang, Apache-2.0 or GPL-2.0-or-later, linked by BuildKit 0.34.0.
+- github.com/spdx/tools-golang, Apache-2.0 or GPL-2.0-or-later, linked by BuildKit 0.34.0 and 0.35.2.
 
 VMPal's own programs in the root disk are not published here: `/sbin/vagent` (the VM's init and agent), `/sbin/vroot`
 (version 2 on) and `/usr/bin/buildbridge` (the build bridge). vagent and vroot are C, statically linked with musl
@@ -109,8 +136,8 @@ VMPal's own programs in the root disk are not published here: `/sbin/vagent` (th
 golang.org/x/sys, golang.org/x/text and google.golang.org/protobuf (BSD-3-Clause), and google.golang.org/grpc and
 google.golang.org/genproto/googleapis/rpc (Apache-2.0).
 
-BuildKit is Apache-2.0. Version 2's buildkitd and buildctl, and version 1's buildctl, are built from BuildKit's release
-tags, linked above. Version 1's buildkitd is Alpine's buildkit package.
+BuildKit is Apache-2.0. Version 2's and 4's buildkitd and buildctl, and version 1's buildctl, are built from BuildKit's
+release tags, linked above. Version 1's buildkitd is Alpine's buildkit package.
 
 ## Something missing?
 

@@ -1,0 +1,12 @@
+Linux for containers 4
+Archive: https://files.vmpal.com/containers/4/vm.aar, 34909924 bytes, SHA-256 749452d4ce2f0f9fafdf15166f534c7e66867a135f7b30c8f907821850259376
+Image: 29243904 bytes, SHA-256 bb34c5b9c1f367b9cf8eec4fb7656610eec88b2cbea3a66355b6414906316d37
+root.ext4: 1073741824 bytes, SHA-256 1b027104b925b87eb83ee8de4e9a65e5c606aedb1078f1dbf149d4c15c28fc45
+Kernel: Linux version 7.3.9 (root@0b0e813c9a52) (gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #1 SMP PREEMPT Thu Dec 17 21:48:14 UTC 2026
+Kernel configuration: embedded (IKCONFIG), SHA-256 8785372539a584fc4b2306352af5aa2688ecdace3fa80a84e43f23ef38b56b75, the same as Scripts/containers/kernel-config-arm64 at 14a7aa12a0a471cbf5a5bd900de7efe43dfd5841
+Alpine: 3.25.1 (aarch64), from https://cdn.alpinelinux.org/v3.25/main, https://cdn.alpinelinux.org/v3.25/community
+Packages: 45 from 30 origins; the source of 22 origins is published
+Linked into them, not in the root: skalibs 2.16.0.0-r0 (into busybox), utmps 0.1.3.4-r1 (into busybox); their source is published
+Go programs no package installs: /usr/bin/buildbridge, /usr/bin/buildctl, /usr/bin/buildkitd; 6 copyleft modules published
+Notices: NOTICES.txt, 1059724 bytes
+Built by VMPal's scripts at 14a7aa12a0a471cbf5a5bd900de7efe43dfd5841

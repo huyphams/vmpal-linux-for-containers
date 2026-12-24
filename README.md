@@ -9,6 +9,32 @@ license texts and notices of all its parts.
 
 ## Versions
 
+### Linux for containers 5
+
+VMPal for Mac 0.148 and 0.149 and VMPal for Linux 0.1.26 on Arm64 use the same Linux kernel and root disk.
+
+| Component | Source and checksums |
+|---|---|
+| Mac | [vm.aar](https://files.vmpal.com/containers/5/vm.aar) · SHA-256 `e75a72f394327d8455c4288811eb05df8a42984bbd678b0caa51a8217da49418` |
+| Linux on Arm64 | [vm.zip](https://files.vmpal.com/containers/linux/aarch64/5/vm.zip) · SHA-256 `dde0c65106617a73b1858323bd6a85b58351ac371b2f111c3d7a85ca10e2477f` |
+| Kernel | [Linux 7.3.11](https://github.com/huyphams/linux/tree/vmpal-v7.3.11) with `VMPal/config-arm64` |
+| BusyBox | [Alpine's busybox 1.38.0-r13](https://github.com/huyphams/busybox/tree/vmpal-1.38.0-r13) and its [linked libraries](5/linked.tsv) |
+| Packages and Go modules | [Alpine Linux 3.25.1](5/packages.tsv), [BuildKit v0.35.2](https://github.com/moby/buildkit/tree/v0.35.2), [module versions](5/go-modules.tsv) |
+| Source archives | [Release vm-5](https://github.com/huyphams/vmpal-linux-for-containers/releases/tag/vm-5) and [SHA-256 checksums](5/SHA256SUMS) |
+| Build and licenses | [Build instructions](5/README.md) and [notices](5/NOTICES.txt) |
+
+### Linux for containers 3 for PCs
+
+| | |
+|---|---|
+| Downloaded by | VMPal for Windows 0.1.26 |
+| Archive | [files.vmpal.com/containers/pc/x86_64/3/vm.zip](https://files.vmpal.com/containers/pc/x86_64/3/vm.zip), SHA-256 `53be8e11bfc71b144028cbff0146bd515b4aedb95e65855906fc105713f3f31b` |
+| Build | [Linux for containers 5 for x86_64 and Hyper-V](5/README.md#linux-for-containers-3-for-pcs) |
+| Kernel | [Linux 7.3.11](https://github.com/huyphams/linux/tree/vmpal-v7.3.11) with `VMPal/config-pc-x86_64` |
+| BusyBox | [Alpine's busybox 1.38.0-r13](https://github.com/huyphams/busybox/tree/vmpal-1.38.0-r13) |
+| Source | [5/packages.tsv](5/packages.tsv) and [release vm-5](https://github.com/huyphams/vmpal-linux-for-containers/releases/tag/vm-5) |
+| Licenses and notices | [NOTICES.txt for PCs](https://files.vmpal.com/containers/pc/x86_64/3/NOTICES.txt) |
+
 ### Linux for containers 4
 
 | | |
@@ -136,7 +162,7 @@ VMPal's own programs in the root disk are not published here: `/sbin/vagent` (th
 golang.org/x/sys, golang.org/x/text and google.golang.org/protobuf (BSD-3-Clause), and google.golang.org/grpc and
 google.golang.org/genproto/googleapis/rpc (Apache-2.0).
 
-BuildKit is Apache-2.0. Version 2's and 4's buildkitd and buildctl, and version 1's buildctl, are built from BuildKit's
+BuildKit is Apache-2.0. The buildkitd and buildctl binaries in versions 2, 4 and 5, and version 1's buildctl, are built from BuildKit's
 release tags, linked above. Version 1's buildkitd is Alpine's buildkit package.
 
 ## Something missing?

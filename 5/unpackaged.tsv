@@ -1,0 +1,12 @@
+path	bytes	sha256	what
+/dev/null	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	not a Go program
+/etc/group-	536	9825f947e9d7404a54bcef54705b5643f2af47d1b19674495e67e1a479908762	not a Go program
+/etc/passwd-	702	31a94f06f17bc3b9085fccab1d0fa6ee9e79c4a1e4d91f617fa5de95863be015	not a Go program
+/etc/resolv.conf	24	5c2c82cc57d0b24c3abd1f5ffc851af96a7274c8cae29cc797842ad13a13580a	not a Go program
+/etc/shadow-	260	d5992a27f05f380fc5faeb82a3359e2f230fd1d6ea6517b45892b771a2194ddb	not a Go program
+/sbin/vagent	198264	19a91db086a902a49c479d18f96941f326beb5c5917a2c738cdef081cc6164d6	not a Go program
+/sbin/vroot	67384	ec0ce7649c0d84c38dc30420fc2ab8b36e64c69c5a5be6442529bd252f8ae040	not a Go program
+/usr/bin/buildbridge	11927714	9185080ea7b6880ea73d020bfa1c8199ba4806c3f0014d79e3daee63015c39e2	Go program (go1.26.12): vmpal.local/buildbridge (devel)
+/usr/bin/buildctl	22610082	e7603e6d592652d3449af74c9c4ccb7732c3ef1e2edd109957b761037bd0506f	Go program (go1.26.12): github.com/moby/buildkit v0.35.2
+/usr/bin/buildkitd	53018786	7828c1216f660a62ba5de257d8b6fd98772cf3e2761136c0ffa90b637722bb2a	Go program (go1.26.12): github.com/moby/buildkit v0.35.2
+/var/log/apk.log	628	360ce094d7efd696f321d52576daa0384d8eabf8972928c0bb14ba6ee4704586	not a Go program

@@ -1,6 +1,6 @@
 # Linux for containers 5
 
-VMPal for Mac 0.148 and 0.149 and VMPal for Linux 0.1.26 on Arm64 download this version.
+VMPal for Mac 0.148–0.150 and VMPal for Linux 0.1.26 on Arm64 download this version.
 Both archives contain identical copies of `Image` and `root.ext4`. VMPal for Windows 0.1.26
 downloads the [x86_64 build for Hyper-V](#linux-for-containers-3-for-pcs).
 
@@ -10,6 +10,11 @@ downloads the [x86_64 build for Hyper-V](#linux-for-containers-3-for-pcs).
 | [Linux archive](https://files.vmpal.com/containers/linux/aarch64/5/vm.zip) | 49,485,982 | `dde0c65106617a73b1858323bd6a85b58351ac371b2f111c3d7a85ca10e2477f` |
 | `Image` | 29,243,904 | `2dfda95422cb547313a14b59386906d9dd8d6c5ea5019ca9eeac57e9a43f5310` |
 | `root.ext4` | 1,073,741,824 | `3dc4a2d85296cefed7c204b908d3522e96bb7dfd1d59d56027e9c0022f297f3b` |
+
+## Additional builds
+
+- [Linux for containers 5 for Linux x64](linux-x86_64/README.md) for QEMU and KVM
+- [Linux for containers 1 for Windows ARM64](pc-aarch64/README.md) for Hyper-V
 
 ## Source and build instructions
 

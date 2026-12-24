@@ -1,17 +1,18 @@
 # Linux for containers: source code
 
-[VMPal](https://vmpal.com) runs Linux containers in a small virtual machine of its own, Linux for containers: a Linux
-kernel from kernel.org, built with VMPal's configuration, and a root disk of Alpine Linux packages, BuildKit and VMPal's
-agent. VMPal downloads it from files.vmpal.com. VMPal for Mac boots it with Apple's Virtualization framework, and VMPal
-for Linux with QEMU and KVM; VMPal for Windows boots an x86_64 build of it on Hyper-V. This repository has the source
-code of its GPL and other copyleft parts, for every version VMPal has shipped, how each version was built, and the
-license texts and notices of all its parts.
+[VMPal](https://vmpal.com) runs containers in a small Linux VM. Its kernel comes from kernel.org and
+uses a configuration specific to each platform. The root disk contains Alpine Linux packages, BuildKit
+and VMPal's agent. VMPal downloads these files from files.vmpal.com and boots the VM with Apple's
+Virtualization framework on Mac, QEMU and KVM on Linux, or Hyper-V on Windows.
+
+This repository provides source code for the GPL and other copyleft components, build instructions
+and license notices for each version listed below.
 
 ## Versions
 
 ### Linux for containers 5
 
-VMPal for Mac 0.148 and 0.149 and VMPal for Linux 0.1.26 on Arm64 use the same Linux kernel and root disk.
+VMPal for Mac 0.148–0.150 and VMPal for Linux 0.1.26 on Arm64 use the same Linux kernel and root disk.
 
 | Component | Source and checksums |
 |---|---|
@@ -22,6 +23,24 @@ VMPal for Mac 0.148 and 0.149 and VMPal for Linux 0.1.26 on Arm64 use the same L
 | Packages and Go modules | [Alpine Linux 3.25.1](5/packages.tsv), [BuildKit v0.35.2](https://github.com/moby/buildkit/tree/v0.35.2), [module versions](5/go-modules.tsv) |
 | Source archives | [Release vm-5](https://github.com/huyphams/vmpal-linux-for-containers/releases/tag/vm-5) and [SHA-256 checksums](5/SHA256SUMS) |
 | Build and licenses | [Build instructions](5/README.md) and [notices](5/NOTICES.txt) |
+
+### Linux for containers 5 for Linux x64
+
+| Component | Source and checksums |
+|---|---|
+| Archive | [vm.zip](https://files.vmpal.com/containers/linux/x86_64/5/vm.zip) · SHA-256 `d8f6e4e526ed35f6f887c783e4a42ae429e89d814f7d8ca267c81ab597c5b7e1` |
+| Kernel | [Linux 7.3.11](https://github.com/huyphams/linux/tree/vmpal-v7.3.11) with [the Linux x64 configuration](5/linux-x86_64/config) |
+| Build | [Instructions and checksums](5/linux-x86_64/README.md) and [source archives](https://github.com/huyphams/vmpal-linux-for-containers/releases/tag/vm-5) |
+| Licenses | [Notices](https://files.vmpal.com/containers/linux/x86_64/5/NOTICES.txt) |
+
+### Linux for containers 1 for Windows ARM64
+
+| Component | Source and checksums |
+|---|---|
+| Archive | [vm.zip](https://files.vmpal.com/containers/pc/aarch64/1/vm.zip) · SHA-256 `85377eb2f7ffa94ec7665e337dee3e3966e93e2919b220c7a555de514bb8683b` |
+| Kernel | [Linux 7.3.11](https://github.com/huyphams/linux/tree/vmpal-v7.3.11) with [the Windows ARM64 configuration](5/pc-aarch64/config) |
+| Build | [Instructions and checksums](5/pc-aarch64/README.md) and [source archives](https://github.com/huyphams/vmpal-linux-for-containers/releases/tag/vm-5) |
+| Licenses | [Notices](https://files.vmpal.com/containers/pc/aarch64/1/NOTICES.txt) |
 
 ### Linux for containers 3 for PCs
 

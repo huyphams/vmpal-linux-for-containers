@@ -14,6 +14,7 @@ downloads the [x86_64 build for Hyper-V](#linux-for-containers-3-for-pcs).
 ## Additional builds
 
 - [Linux for containers 5 for Linux x64](linux-x86_64/README.md) for QEMU and KVM
+- [Linux for containers 2 for Windows ARM64](pc-aarch64/2/README.md) for Hyper-V with x86-64 Linux user-mode emulation
 - [Linux for containers 1 for Windows ARM64](pc-aarch64/README.md) for Hyper-V
 
 ## Source and build instructions

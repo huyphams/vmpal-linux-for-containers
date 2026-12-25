@@ -33,6 +33,15 @@ VMPal for Mac 0.148–0.150 and VMPal for Linux 0.1.26 on Arm64 use the same Lin
 | Build | [Instructions and checksums](5/linux-x86_64/README.md) and [source archives](https://github.com/huyphams/vmpal-linux-for-containers/releases/tag/vm-5) |
 | Licenses | [Notices](https://files.vmpal.com/containers/linux/x86_64/5/NOTICES.txt) |
 
+### Linux for containers 2 for Windows ARM64
+
+| Component | Source and checksums |
+|---|---|
+| Archive | [vm.zip](https://files.vmpal.com/containers/pc/aarch64/2/vm.zip) · SHA-256 `a5ff97021222a0f88848ea3c107fb1a6d60722672c8fb39807925ed633844236` |
+| Kernel | [Linux 7.3.11](https://github.com/huyphams/linux/tree/vmpal-v7.3.11) with [the Windows ARM64 configuration](5/pc-aarch64/config) |
+| Build | [Instructions and checksums](5/pc-aarch64/2/README.md), [QEMU and library sources](https://github.com/huyphams/vmpal-linux-for-containers/releases/tag/pc-aarch64-2) and [base package sources](https://github.com/huyphams/vmpal-linux-for-containers/releases/tag/vm-5) |
+| Licenses | [Notices](https://files.vmpal.com/containers/pc/aarch64/2/NOTICES.txt) |
+
 ### Linux for containers 1 for Windows ARM64
 
 | Component | Source and checksums |

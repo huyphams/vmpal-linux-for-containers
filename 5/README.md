@@ -1,7 +1,7 @@
 # Linux for containers 5
 
-VMPal for Mac 0.148–0.150 and VMPal for Linux 0.1.26 on Arm64 download this version.
-Both archives contain identical copies of `Image` and `root.ext4`. VMPal for Windows 0.1.26
+VMPal for Mac 0.148–0.157 and VMPal for Linux 0.1.26–0.1.29 on Arm64 download this version.
+Both archives contain identical copies of `Image` and `root.ext4`. VMPal for Windows 0.1.26–0.1.29
 downloads the [x86_64 build for Hyper-V](#linux-for-containers-3-for-pcs).
 
 | File | Bytes | SHA-256 |
@@ -34,6 +34,8 @@ are in this folder, along with [license texts and notices](NOTICES.txt) and [bui
 - **BusyBox.** The [BusyBox source and build instructions](https://github.com/huyphams/busybox/tree/vmpal-1.38.0-r13/VMPal)
   cover Alpine's 1.38.0-r13 package. The release includes the sources for the two libraries linked into BusyBox,
   [skalibs 2.16.0.0-r0 and utmps 0.1.3.4-r1](linked.tsv).
+- **crun.** Alpine's crun 1.31 links argp-standalone 1.5.0-r1 (LGPL-2.1-or-later), whose source is
+  `argp-standalone-1.5.0-r1-source.tar` in [release vm-6](https://github.com/huyphams/vmpal-linux-for-containers/releases/tag/vm-6).
 - **Go programs.** Go 1.26.12 built `buildkitd` and `buildctl` from
   [BuildKit v0.35.2](https://github.com/moby/buildkit/tree/v0.35.2).
   [go-modules.tsv](go-modules.tsv) lists modules and hashes for both programs and the build bridge.
@@ -42,7 +44,7 @@ are in this folder, along with [license texts and notices](NOTICES.txt) and [bui
 
 ## Linux for containers 3 for PCs
 
-VMPal for Windows 0.1.26 downloads the x86_64 build of version 5 for Hyper-V. Both builds use the same
+VMPal for Windows 0.1.26–0.1.29 downloads the x86_64 build of version 5 for Hyper-V. Both builds use the same
 Linux 7.3.11 sources and all 45 Alpine Linux 3.25.1 packages in [packages.tsv](packages.tsv), with matching
 versions and aports commits.
 

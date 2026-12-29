@@ -1,7 +1,7 @@
 # Linux for containers 5
 
-VMPal for Mac 0.148–0.157 and VMPal for Linux 0.1.26–0.1.29 on Arm64 download this version.
-Both archives contain identical copies of `Image` and `root.ext4`. VMPal for Windows 0.1.26–0.1.29
+VMPal for Mac 0.148–0.157 and VMPal for Linux 0.1.26–0.1.28 on Arm64 download this version.
+Both archives contain identical copies of `Image` and `root.ext4`. VMPal for Windows 0.1.26–0.1.28
 downloads the [x86_64 build for Hyper-V](#linux-for-containers-3-for-pcs).
 
 | File | Bytes | SHA-256 |
@@ -44,7 +44,7 @@ are in this folder, along with [license texts and notices](NOTICES.txt) and [bui
 
 ## Linux for containers 3 for PCs
 
-VMPal for Windows 0.1.26–0.1.29 downloads the x86_64 build of version 5 for Hyper-V. Both builds use the same
+VMPal for Windows 0.1.26–0.1.28 downloads the x86_64 build of version 5 for Hyper-V. Both builds use the same
 Linux 7.3.11 sources and all 45 Alpine Linux 3.25.1 packages in [packages.tsv](packages.tsv), with matching
 versions and aports commits.
 

@@ -42,8 +42,6 @@ give the shipped `vmlinuz` byte for byte (checked on 2026-12-28). Another toolch
 The root disk reuses the programs and Alpine Linux 3.25.1 packages from the build for
 [Windows on x64](../README.md#linux-for-containers-4-for-pcs). Download [that archive](https://files.vmpal.com/containers/pc/x86_64/4/vm.zip) as
 `original.zip` and verify SHA-256 `fef644e6f53bb86b87399d0a9326947fd5f5989eb5177b398c93b7863b4634d6`.
-It goes online with the next VMPal for Windows; until then, use `root.ext4` from the `vm.zip` above, which is what
-the next commands make.
 
 Extract the x86_64 filesystem from the fixed VHD and set its initial DNS server.
 Run these commands on Linux with `unzip`, `e2fsprogs` and `qemu-utils`.

@@ -3,7 +3,6 @@
 Windows ARM64 can run x86-64 Linux containers alongside native ARM64 containers.
 This version has the programs of [Linux for containers 6](../README.md), with crun 1.32. Its kernel and its QEMU are
 the files from [version 2](../../5/pc-aarch64/2/README.md): Linux 7.3.11 and QEMU 11.2.0, which runs x86-64 programs.
-The links to its archive and notices work once the next VMPal for Windows is out.
 
 | File | Bytes | SHA-256 |
 |---|---:|---|

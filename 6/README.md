@@ -1,7 +1,7 @@
 # Linux for containers 6
 
-VMPal for Mac after 0.157 and VMPal for Linux after 0.1.29 on Arm64 download this version.
-Both archives contain identical copies of `Image` and `root.ext4`. VMPal for Windows after 0.1.29
+VMPal for Mac 0.158 or later and VMPal for Linux 0.1.29 or later on Arm64 download this version.
+Both archives contain identical copies of `Image` and `root.ext4`. VMPal for Windows 0.1.29 or later
 downloads the [x86_64 build for Hyper-V](#linux-for-containers-4-for-pcs).
 
 | File | Bytes | SHA-256 |
@@ -46,10 +46,9 @@ are in this folder, along with [license texts and notices](NOTICES.txt) and [bui
 
 ## Linux for containers 4 for PCs
 
-VMPal for Windows after 0.1.29 downloads the x86_64 build of version 6's root disk for Hyper-V. Its kernel is the file
+VMPal for Windows 0.1.29 or later downloads the x86_64 build of version 6's root disk for Hyper-V. Its kernel is the file
 from [version 3 for PCs](../5/README.md#linux-for-containers-3-for-pcs), Linux 7.3.11. The root disk has the 44 Alpine
 Linux 3.25.1 packages in [packages.tsv](packages.tsv), with matching versions and aports commits, and crun 1.32.
-The links to its archive and notices work once that release is out.
 
 | File | Bytes | SHA-256 |
 |---|---:|---|

@@ -12,7 +12,7 @@ and license notices for each version listed below.
 
 ### Linux for containers 6
 
-VMPal for Mac after 0.157 and VMPal for Linux after 0.1.29 on Arm64 use the same Linux kernel and root disk.
+VMPal for Mac 0.158 or later and VMPal for Linux 0.1.29 or later on Arm64 use the same Linux kernel and root disk.
 
 | Component | Source and checksums |
 |---|---|
@@ -27,7 +27,7 @@ VMPal for Mac after 0.157 and VMPal for Linux after 0.1.29 on Arm64 use the same
 
 ### Linux for containers 6 for Linux x64
 
-VMPal for Linux after 0.1.29 on x86_64.
+VMPal for Linux 0.1.29 or later on x86_64.
 
 | Component | Source and checksums |
 |---|---|
@@ -38,7 +38,7 @@ VMPal for Linux after 0.1.29 on x86_64.
 
 ### Linux for containers 4 for PCs
 
-VMPal for Windows after 0.1.29 on x86_64. The archive and notices links work once that release is out.
+VMPal for Windows 0.1.29 or later on x86_64.
 
 | Component | Source and checksums |
 |---|---|
@@ -49,7 +49,7 @@ VMPal for Windows after 0.1.29 on x86_64. The archive and notices links work onc
 
 ### Linux for containers 3 for Windows ARM64
 
-VMPal for Windows after 0.1.29 on ARM64. The archive and notices links work once that release is out.
+VMPal for Windows 0.1.29 or later on ARM64.
 
 | Component | Source and checksums |
 |---|---|
@@ -60,7 +60,7 @@ VMPal for Windows after 0.1.29 on ARM64. The archive and notices links work once
 
 ### Linux for containers 5
 
-VMPal for Mac 0.148–0.157 and VMPal for Linux 0.1.26–0.1.29 on Arm64 use the same Linux kernel and root disk.
+VMPal for Mac 0.148–0.157 and VMPal for Linux 0.1.26–0.1.28 on Arm64 use the same Linux kernel and root disk.
 
 | Component | Source and checksums |
 |---|---|
@@ -103,7 +103,7 @@ VMPal for Mac 0.148–0.157 and VMPal for Linux 0.1.26–0.1.29 on Arm64 use the
 
 | | |
 |---|---|
-| Downloaded by | VMPal for Windows 0.1.26–0.1.29 |
+| Downloaded by | VMPal for Windows 0.1.26–0.1.28 |
 | Archive | [files.vmpal.com/containers/pc/x86_64/3/vm.zip](https://files.vmpal.com/containers/pc/x86_64/3/vm.zip), SHA-256 `53be8e11bfc71b144028cbff0146bd515b4aedb95e65855906fc105713f3f31b` |
 | Build | [Linux for containers 5 for x86_64 and Hyper-V](5/README.md#linux-for-containers-3-for-pcs) |
 | Kernel | [Linux 7.3.11](https://github.com/huyphams/linux/tree/vmpal-v7.3.11) with `VMPal/config-pc-x86_64` |
